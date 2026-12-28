@@ -302,34 +302,6 @@ body.banner-hidden .site-header { top: 0; }
   text-transform: uppercase;
 }
 
-.marquee {
-  margin-top: 24px;
-  overflow: hidden;
-  border-top: 1px solid var(--line);
-  border-bottom: 1px solid var(--line);
-  background: var(--ink);
-  color: var(--bg);
-}
-
-.marquee-track {
-  display: flex;
-  width: max-content;
-  gap: 28px;
-  padding: 14px 0;
-  animation: marquee 28s linear infinite;
-  font-family: "Archivo Black", Archivo, sans-serif;
-  font-size: 18px;
-  letter-spacing: -0.03em;
-  text-transform: uppercase;
-}
-
-.marquee-track span { white-space: nowrap; }
-
-@keyframes marquee {
-  from { transform: translateX(0); }
-  to { transform: translateX(-50%); }
-}
-
 .section, .pricing, .faq, .final { scroll-margin-top: 130px; }
 
 .section, .pricing, .faq, .final {
@@ -1063,11 +1035,9 @@ body.banner-hidden .site-header { top: 0; }
   .hero-copy > p:not(.kicker) { margin-top: 12px; font-size: 16px; }
   .hero-actions { margin-top: 16px; }
   .hero-note { margin-top: 10px; }
-  .marquee { margin-top: 16px; }
 }
 
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
-  .marquee-track { animation: none; }
   .btn:active { transform: none; }
 }
