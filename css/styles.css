@@ -16,6 +16,7 @@ html { scroll-behavior: smooth; }
 
 body {
   margin: 0;
+  padding-bottom: 88px;
   background: var(--bg);
   color: var(--ink);
   font-family: Inter, "Inter Fallback", sans-serif;
@@ -743,6 +744,163 @@ body.banner-hidden .site-header { top: 0; }
   padding: 18px 24px;
 }
 
+.page {
+  width: min(760px, calc(100% - 48px));
+  margin: 36px auto 24px;
+}
+
+.page-wide { width: min(var(--max), calc(100% - 48px)); }
+
+.crumbs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 0 0 22px;
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.crumbs a { text-decoration: underline; text-underline-offset: 3px; }
+
+.page h1 {
+  font-size: clamp(36px, 5vw, 56px);
+  line-height: 1.02;
+  margin-bottom: 16px;
+}
+
+.page .lead {
+  color: var(--muted);
+  font-size: 18px;
+  line-height: 1.5;
+  margin: 0 0 28px;
+}
+
+.meta-line {
+  color: var(--muted);
+  font-size: 13px;
+  margin: 0 0 22px;
+}
+
+.prose h2 {
+  font-size: 28px;
+  line-height: 1.15;
+  margin: 36px 0 12px;
+}
+
+.prose h3 {
+  font-size: 20px;
+  margin: 24px 0 8px;
+}
+
+.prose p, .prose li {
+  color: var(--ink);
+  font-size: 16px;
+  line-height: 1.65;
+}
+
+.prose p { margin: 0 0 14px; }
+
+.prose ul, .prose ol {
+  margin: 0 0 16px;
+  padding-left: 1.2em;
+}
+
+.prose a {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.prose img {
+  width: 100%;
+  height: auto;
+  margin: 22px 0 8px;
+  border-radius: 16px;
+  background: var(--soft);
+}
+
+.caption {
+  color: var(--muted);
+  font-size: 13px;
+  margin: 0 0 18px;
+}
+
+.card-list, .post-list {
+  display: grid;
+  gap: 12px;
+  margin: 22px 0 8px;
+  padding: 0;
+  list-style: none;
+}
+
+.card-list a, .post-list a {
+  display: block;
+  padding: 18px 18px 16px;
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  background: white;
+}
+
+.card-list h2, .post-list h2, .card-list h3, .post-list h3 {
+  font-size: 22px;
+  margin-bottom: 6px;
+}
+
+.card-list p, .post-list p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 15px;
+}
+
+.page-cta {
+  margin: 40px 0 12px;
+  padding: 28px;
+  border-radius: 20px;
+  background: var(--hero);
+}
+
+.page-cta h2 { font-size: 28px; margin-bottom: 8px; }
+
+.page-cta p { color: var(--muted); margin: 0 0 16px; }
+
+.home-copy {
+  width: min(760px, calc(100% - 48px));
+  margin: 72px auto 0;
+}
+
+.home-copy h2 {
+  font-size: 32px;
+  margin-bottom: 12px;
+}
+
+.home-copy p, .home-copy li {
+  font-size: 16px;
+  line-height: 1.65;
+}
+
+.home-copy a { text-decoration: underline; text-underline-offset: 3px; }
+
+.wa-float {
+  position: fixed;
+  right: 18px;
+  bottom: 18px;
+  z-index: 40;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 48px;
+  padding: 0 16px;
+  border-radius: 999px;
+  background: #128c7e;
+  color: white;
+  font-size: 14px;
+  font-weight: 600;
+  box-shadow: 0 8px 24px oklch(0.2 0 0 / 0.16);
+}
+
+.wa-float:hover { background: #0e7368; }
+
+.footer-grid a[data-whatsapp] { display: inline-block; }
+
 @media (max-width: 900px) {
   .pill-nav, .header-actions { display: none; }
 
@@ -804,17 +962,26 @@ body.banner-hidden .site-header { top: 0; }
   .hero-panel {
     min-height: 620px;
     margin: 12px 12px 0;
-    padding: 64px 18px 48px;
+    padding: 64px 18px 96px;
+  }
+
+  .wa-float {
+    right: 12px;
+    bottom: 12px;
   }
 
   .hero h1 { font-size: 40px; }
 
   .hero-actions { flex-direction: column; width: min(100%, 320px); }
 
-  .section, .pricing, .faq, .final {
+  .section, .pricing, .faq, .final, .home-copy {
     width: calc(100% - 32px);
     margin-top: 72px;
   }
+
+  .page, .page-wide { width: calc(100% - 32px); }
+
+  .page h1 { font-size: 36px; }
 
   .section h2, .faq h2 { font-size: 32px; line-height: 1.1; }
 

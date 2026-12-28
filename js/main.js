@@ -14,6 +14,10 @@
     el.setAttribute("rel", "noopener noreferrer");
   });
 
+  document.querySelectorAll("[data-whatsapp-number]").forEach(function (el) {
+    el.textContent = site.whatsappDisplay || "06 12 42 53 90";
+  });
+
   const banner = document.getElementById("banner");
   const bannerClose = document.querySelector(".banner-close");
   if (banner && bannerClose) {
