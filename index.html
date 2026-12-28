@@ -21,14 +21,14 @@
     <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
     <style>
       .brand svg { width: 22px; height: 22px; }
       .banner-short { display: none; }
       .footer-mark { display: block; width: min(1200px, 100%); height: auto; }
       @media (max-width: 900px) { .banner-short { display: inline; } .banner-full { display: none; } }
     </style>
-    <link rel="stylesheet" href="css/styles.css?v=7" />
+    <link rel="stylesheet" href="css/styles.css?v=8" />
     <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -157,7 +157,8 @@
 
     <main id="inhoud">
       <section class="hero" id="top">
-        <div class="hero-panel">
+        <div class="hero-copy">
+          <p class="kicker">Studio uit Venlo</p>
           <h1>Websites en software<br />voor groeiende ondernemers</h1>
           <p>
             Ik ontwerp en bouw het zelf. Website vanaf €500, custom software vanaf €750.
@@ -169,33 +170,55 @@
           </div>
           <p class="hero-note">Persoonlijk contact, van het eerste bericht tot de livegang.</p>
         </div>
+        <a class="hero-visual" href="werk/janssen-voetbalschool/">
+          <img src="assets/work/janssen-board.png?v=5" alt="Ontwerpbord van de website Janssen Voetbalschool" width="642" height="564" />
+          <span>Janssen Voetbalschool <span aria-hidden="true">→</span></span>
+        </a>
       </section>
+
+      <div class="marquee" aria-hidden="true">
+        <div class="marquee-track">
+          <span>Venlo</span><span>Venray</span><span>Horst aan de Maas</span><span>Peel en Maas</span><span>Beesel</span><span>Bergen</span><span>Gennep</span><span>Mook en Middelaar</span>
+          <span>Venlo</span><span>Venray</span><span>Horst aan de Maas</span><span>Peel en Maas</span><span>Beesel</span><span>Bergen</span><span>Gennep</span><span>Mook en Middelaar</span>
+        </div>
+      </div>
 
       <section class="section" id="aanpak">
         <div class="section-head">
           <h2>Aanpak</h2>
           <a class="quiet-link" href="werk/">Bekijk het werk →</a>
         </div>
-        <article class="split">
-          <a href="werk/janssen-voetbalschool/">
+        <div class="case-grid">
+          <a class="case-card" href="werk/janssen-voetbalschool/">
             <img src="assets/work/janssen-board.png?v=5" alt="Ontwerpbord van de website Janssen Voetbalschool" width="642" height="564" />
+            <div>
+              <h3>Eerst zien wat er komt</h3>
+              <p>Je krijgt het ontwerp te zien voordat de site live gaat. Op dit bord van Janssen Voetbalschool staan de pagina’s naast elkaar.</p>
+              <span>Case →</span>
+            </div>
           </a>
-          <div class="split-copy">
-            <h3>Eerst zien wat er komt</h3>
-            <p>Je krijgt het ontwerp te zien voordat de site live gaat. Op dit bord van Janssen Voetbalschool staan de pagina’s naast elkaar, zodat de opbouw in één oogopslag duidelijk is.</p>
-            <a class="quiet-link" href="werk/janssen-voetbalschool/">Case bekijken →</a>
-          </div>
-        </article>
-        <article class="split split-flip">
-          <div class="split-copy">
-            <h3>Daarna bouwen en nalopen</h3>
-            <p>Als de indeling klopt, bouw ik de site en lopen we hem na op telefoon en desktop. Het bord van Aetherfield laat de stijl en de pagina’s van dat ontwerp zien.</p>
-            <a class="quiet-link" href="werk/aetherfield/">Case bekijken →</a>
-          </div>
-          <a href="werk/aetherfield/">
+          <a class="case-card" href="werk/aetherfield/">
             <img src="assets/work/aetherfield-board.png?v=5" alt="Ontwerpbord van de website Aetherfield" width="1106" height="592" />
+            <div>
+              <h3>Daarna bouwen</h3>
+              <p>Als de indeling klopt, bouw ik de site en lopen we hem na op telefoon en desktop. Het bord van Aetherfield laat de stijl zien.</p>
+              <span>Case →</span>
+            </div>
           </a>
-        </article>
+        </div>
+      </section>
+
+      <section class="statement">
+        <div>
+          <p class="kicker">Wie het maakt</p>
+          <h2>Eén maker. Van app tot live.</h2>
+          <p>Ik ben Jordi van den Heuvel. Je praat met degene die ontwerpt en bouwt. Geen tussenlaag, wel een heldere afspraak over wat er komt.</p>
+          <div class="hero-actions">
+            <a class="btn btn-light" href="over/">Over mij</a>
+            <a class="btn btn-dark" href="werkwijze/">Werkwijze</a>
+          </div>
+        </div>
+        <img src="assets/photos/maker.jpg" alt="Werkplek met laptop waarop code openstaat" width="1200" height="800" />
       </section>
 
       <section class="section change-section" id="wijzigingen">
@@ -211,56 +234,26 @@
           <h2>Van appje tot livegang</h2>
           <a class="quiet-link" href="diensten/">Alle diensten →</a>
         </div>
-
         <div class="feature-grid">
           <article class="feature-card">
-            <div class="feature-visual feature-chat">
-              <div class="chat-window">
-                <p class="chat-kicker">WhatsApp</p>
-                <p class="chat-bubble">Hoi Jordi, ik wil een website.</p>
-                <p class="chat-reply">Ik lees het en reageer zelf.</p>
-              </div>
-            </div>
             <div class="feature-copy">
               <h3>Stuur een bericht</h3>
               <p>Vertel kort wat je zoekt. Ik denk mee over de volgende stap.</p>
             </div>
           </article>
-
           <article class="feature-card">
-            <div class="feature-visual feature-browser">
-              <img class="feature-board" src="assets/work/janssen-board.png?v=5" alt="Ontwerpbord van de website Janssen Voetbalschool" width="642" height="564" loading="lazy" />
-            </div>
             <div class="feature-copy">
               <h3>Ik ontwerp en bouw</h3>
               <p>Je praat met degene die het werk maakt. Geen tussenpersoon.</p>
             </div>
           </article>
-
           <article class="feature-card">
-            <div class="feature-visual feature-status">
-              <div class="status-card">
-                <p><span></span> Ontwerp klaar</p>
-                <p><span></span> Gebouwd en nagelopen</p>
-                <p><span></span> Live gezet</p>
-                <p class="is-wait"><span></span> Bereikbaar voor aanpassingen</p>
-              </div>
-            </div>
             <div class="feature-copy">
               <h3>Livegang en nazorg</h3>
               <p>Ik zet het online en blijf bereikbaar voor aanpassingen.</p>
             </div>
           </article>
-
           <article class="feature-card">
-            <div class="feature-visual feature-icons">
-              <span>Website</span>
-              <span>Software</span>
-              <span>€500</span>
-              <span>€750</span>
-              <span>1:1</span>
-              <span>WhatsApp</span>
-            </div>
             <div class="feature-copy">
               <h3>Heldere prijzen</h3>
               <p>Website vanaf €500. Custom software vanaf €750.</p>
@@ -274,7 +267,6 @@
           <h2>Heldere prijzen</h2>
           <p>Een website vanaf €500. Custom software vanaf €750. Grotere wensen stemmen we eerst samen af.</p>
         </div>
-
         <div class="price-shell">
           <div class="price-grid">
             <article class="price-card">
@@ -292,7 +284,6 @@
               </ul>
               <a class="btn btn-light btn-block" data-whatsapp data-message="Hoi Jordi, ik wil graag een website laten maken." href="contact/">Vraag een website aan</a>
             </article>
-
             <article class="price-card price-card-featured">
               <div class="price-top">
                 <h3>Software</h3>
@@ -306,11 +297,10 @@
                 <li>Livegang inbegrepen</li>
                 <li>Nazorg na oplevering</li>
               </ul>
-              <a class="btn btn-blue btn-block" data-whatsapp data-message="Hoi Jordi, ik wil graag custom software laten maken." href="contact/">Vraag software aan · €750</a>
+              <a class="btn btn-blue btn-block" data-whatsapp data-message="Hoi Jordi, ik wil graag custom software laten maken." href="contact/">Vraag software aan</a>
             </article>
           </div>
         </div>
-
         <div class="price-links">
           <a href="werk/"><span>Werk</span> Janssen en Aetherfield <span aria-hidden="true">→</span></a>
           <a href="contact/" data-whatsapp><span>Contact</span> via WhatsApp <span aria-hidden="true">→</span></a>
@@ -320,11 +310,11 @@
 
       <section class="home-copy">
         <h2>Websites en software laten maken</h2>
-          <p>
-            Ik ben Jordi van den Heuvel. Ik maak websites en custom software voor ondernemers in Noord-Limburg, onder meer in Venlo, Venray, Horst en Peel en Maas.
-            Een website begint bij €500. Een programma op maat begint bij €750. Het exacte bedrag hangt af van pagina’s, inhoud en wat de site of tool moet kunnen.
-            Zoek je gericht op <a href="website-maken-venlo/">website maken in Venlo</a>, dan staat daar de pagina voor die stad. De andere gemeenten staan op <a href="noord-limburg/">Noord-Limburg</a>.
-          </p>
+        <p>
+          Ik ben Jordi van den Heuvel. Ik maak websites en custom software voor ondernemers in Noord-Limburg, onder meer in Venlo, Venray, Horst en Peel en Maas.
+          Een website begint bij €500. Een programma op maat begint bij €750. Het exacte bedrag hangt af van pagina’s, inhoud en wat de site of tool moet kunnen.
+          Zoek je gericht op <a href="website-maken-venlo/">website maken in Venlo</a>, dan staat daar de pagina voor die stad. De andere gemeenten staan op <a href="noord-limburg/">Noord-Limburg</a>.
+        </p>
         <p>
           Wil je vooral uitleggen wat je doet, wie je bent en hoe iemand contact opneemt, dan past een
           <a href="website-laten-maken/">website laten maken</a>.
