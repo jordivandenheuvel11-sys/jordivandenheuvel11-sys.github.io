@@ -28,7 +28,7 @@
       .footer-mark { display: block; width: min(1200px, 100%); height: auto; }
       @media (max-width: 900px) { .banner-short { display: inline; } .banner-full { display: none; } }
     </style>
-    <link rel="stylesheet" href="css/styles.css?v=6" />
+    <link rel="stylesheet" href="css/styles.css?v=7" />
     <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -164,33 +164,45 @@
             Je appt mij, en we gaan live.
           </p>
           <div class="hero-actions">
-            <a class="btn btn-dark" href="werk/">Bekijk het werk</a>
+            <a class="btn btn-dark" href="#aanpak">Bekijk de aanpak</a>
             <a class="btn btn-light" data-whatsapp href="contact/">App via WhatsApp</a>
           </div>
           <p class="hero-note">Persoonlijk contact, van het eerste bericht tot de livegang.</p>
         </div>
       </section>
 
-      <section class="section" id="werk">
+      <section class="section" id="aanpak">
         <div class="section-head">
-          <h2>Bekijk het werk</h2>
-          <a class="quiet-link" href="prijzen/">Bekijk prijzen →</a>
+          <h2>Aanpak</h2>
+          <a class="quiet-link" href="werk/">Bekijk het werk →</a>
         </div>
-        <div class="boards" id="werk-galerij">
-          <a class="board" href="werk/janssen-voetbalschool/">
+        <article class="split">
+          <a href="werk/janssen-voetbalschool/">
             <img src="assets/work/janssen-board.png?v=5" alt="Ontwerpbord van de website Janssen Voetbalschool" width="642" height="564" />
-            <div class="card-meta">
-              <h3>Janssen Voetbalschool</h3>
-              <span>Case bekijken</span>
-            </div>
           </a>
-          <a class="board" href="werk/aetherfield/">
+          <div class="split-copy">
+            <h3>Eerst zien wat er komt</h3>
+            <p>Je krijgt het ontwerp te zien voordat de site live gaat. Op dit bord van Janssen Voetbalschool staan de pagina’s naast elkaar, zodat de opbouw in één oogopslag duidelijk is.</p>
+            <a class="quiet-link" href="werk/janssen-voetbalschool/">Case bekijken →</a>
+          </div>
+        </article>
+        <article class="split split-flip">
+          <div class="split-copy">
+            <h3>Daarna bouwen en nalopen</h3>
+            <p>Als de indeling klopt, bouw ik de site en lopen we hem na op telefoon en desktop. Het bord van Aetherfield laat de stijl en de pagina’s van dat ontwerp zien.</p>
+            <a class="quiet-link" href="werk/aetherfield/">Case bekijken →</a>
+          </div>
+          <a href="werk/aetherfield/">
             <img src="assets/work/aetherfield-board.png?v=5" alt="Ontwerpbord van de website Aetherfield" width="1106" height="592" />
-            <div class="card-meta">
-              <h3>Aetherfield</h3>
-              <span>Case bekijken</span>
-            </div>
           </a>
+        </article>
+      </section>
+
+      <section class="section change-section" id="wijzigingen">
+        <div class="change-panel">
+          <h2>Wijzigingen via WhatsApp</h2>
+          <p>Een nieuwe tekst, een extra pagina of een aanpassing vraag je via WhatsApp. Geen mailcontact. Je stuurt een bericht, ik lees het zelf, en je hoeft niet dagen te wachten.</p>
+          <a class="btn btn-dark" data-whatsapp data-message="Hoi Jordi, ik wil graag iets laten aanpassen." href="contact/">Vraag een wijziging aan</a>
         </div>
       </section>
 
@@ -365,7 +377,7 @@
           </details>
           <details>
             <summary>Kan ik later nog dingen laten aanpassen?</summary>
-            <p>Ja. Nieuwe tekst, een extra pagina of een functie erbij. Je blijft bij mij terecht.</p>
+            <p>Ja. Nieuwe tekst, een extra pagina of een functie erbij. Dat vraag je via WhatsApp, niet via mail. Je hoeft niet dagen te wachten.</p>
           </details>
           <details>
             <summary>Wie maakt het werk?</summary>
@@ -380,7 +392,7 @@
           <p>Een website, software, of allebei. App 06 12 42 53 90, dan denk ik mee.</p>
           <div class="hero-actions">
             <a class="btn btn-dark" data-whatsapp href="contact/">App via WhatsApp</a>
-            <a class="btn btn-light" href="werk/">Bekijk het werk</a>
+            <a class="btn btn-light" href="#aanpak">Bekijk de aanpak</a>
           </div>
         </div>
       </section>

@@ -314,6 +314,61 @@ body.banner-hidden .site-header { top: 0; }
 
 .quiet-link:hover { color: var(--ink); }
 
+.split {
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(240px, 0.85fr);
+  gap: 28px;
+  align-items: center;
+  margin-top: 16px;
+  padding: 18px;
+  border: 1px solid var(--line);
+  border-radius: 20px;
+  background: white;
+}
+
+.split-flip { grid-template-columns: minmax(240px, 0.85fr) minmax(0, 1.15fr); }
+
+.split img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 14px;
+  background: #e5e5e5;
+}
+
+.split-copy h3 {
+  font-size: 28px;
+  line-height: 1.1;
+  margin-bottom: 10px;
+}
+
+.split-copy p {
+  margin: 0 0 14px;
+  color: var(--muted);
+  font-size: 16px;
+  line-height: 1.55;
+}
+
+.change-panel {
+  padding: 36px 32px;
+  border-radius: 24px;
+  background: var(--hero);
+}
+
+.change-panel h2 {
+  font-size: 40px;
+  line-height: 1.05;
+  margin-bottom: 12px;
+}
+
+.change-panel p {
+  max-width: 640px;
+  margin: 0 0 20px;
+  color: var(--muted);
+  font-size: 16px;
+  line-height: 1.55;
+}
+
 .boards {
   display: grid;
   gap: 16px;
@@ -955,9 +1010,15 @@ body.banner-hidden .site-header { top: 0; }
 
   .mobile-menu a:hover { background: oklch(0.97 0.004 255); }
 
-  .feature-grid, .price-grid, .price-links, .faq, .footer-grid {
+  .feature-grid, .price-grid, .price-links, .faq, .footer-grid, .split, .split-flip {
     grid-template-columns: 1fr;
   }
+
+  .split-flip img, .split-flip a:has(img) { order: -1; }
+
+  .change-panel { padding: 28px 20px; }
+
+  .change-panel h2, .split-copy h3 { font-size: 28px; }
 
   .hero-panel {
     min-height: 620px;
