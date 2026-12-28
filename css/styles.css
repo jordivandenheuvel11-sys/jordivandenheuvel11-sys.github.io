@@ -946,16 +946,25 @@ body.banner-hidden .site-header { top: 0; }
   display: inline-flex;
   align-items: center;
   justify-content: center;
+  gap: 8px;
   min-height: 48px;
-  padding: 0 16px;
+  padding: 0 16px 0 12px;
   border-radius: 999px;
-  background: #128c7e;
-  color: white;
+  border: 1px solid #b7e3a4;
+  background: #d9f8c8;
+  color: #0d3b24;
   font-size: 14px;
   font-weight: 600;
 }
 
-.wa-float:hover { background: #0e7368; }
+.wa-float svg {
+  display: block;
+  width: 22px;
+  height: 22px;
+  flex: none;
+}
+
+.wa-float:hover { background: #c8f0b2; }
 
 .footer-grid a[data-whatsapp] { display: inline-block; }
 
