@@ -1,14 +1,59 @@
 # Jordi van den Heuvel
 
-> Websites vanaf €500 en custom software vanaf €750, voor ondernemers in Noord-Limburg. Contact via WhatsApp op 06 12 42 53 90.
+> Websites en software voor groeiende ondernemers in Noord-Limburg. Websites vanaf €500, custom software vanaf €750. Contact via WhatsApp op 06 12 42 53 90.
 
-Jordi van den Heuvel werkt vanuit Venlo. Hij ontwerpt en bouwt zelf. LinkedIn: https://www.linkedin.com/in/jordi-van-den-heuvel-958680257
+Base URL: https://jordivdheuvel.me/
 
-## Pagina's
+Jordi van den Heuvel woont en werkt vanuit Venlo. Hij ontwerpt en bouwt zelf. Hij studeert Entrepreneurship & Business Innovation aan Tilburg University.
 
-- [Home](https://jordivdheuvel.me/): overzicht van het aanbod
-- [Website laten maken](https://jordivdheuvel.me/website-laten-maken/): websites vanaf €500
-- [Custom software](https://jordivdheuvel.me/custom-software/): software vanaf €750
-- [Noord-Limburg](https://jordivdheuvel.me/noord-limburg/): gemeenten in het werkgebied
-- [Website maken in Venlo](https://jordivdheuvel.me/website-maken-venlo/): Venlo en de kernen van de gemeente
-- [Contact](https://jordivdheuvel.me/contact/): WhatsApp 06 12 42 53 90
+De prijzen op de site zijn vanafprijzen. Een website begint bij €500. Custom software begint bij €750. Het bedrag hangt af van pagina’s, inhoud, functies en wensen. Dat wordt afgestemd voordat het werk groter wordt dan de startprijs. De vanafprijs is in elke gemeente van Noord-Limburg hetzelfde. Er staat geen btw-bedrag op de site.
+
+Contact loopt via WhatsApp. Jordi leest het bericht zelf. Een eerste bericht kan kort zijn: wat je doet, voor wie de site of tool is, en wat iemand moet kunnen doen of vinden.
+
+- WhatsApp: 06 12 42 53 90, https://wa.me/31612425390
+- LinkedIn: https://www.linkedin.com/in/jordi-van-den-heuvel-958680257
+- Er staat geen kantooradres op de site.
+
+Werkgebied: de acht gemeenten van Noord-Limburg. Venlo, Peel en Maas, Venray, Horst aan de Maas, Gennep, Beesel, Bergen en Mook en Middelaar.
+
+## Diensten en prijzen
+
+- [Home](https://jordivdheuvel.me/): overzicht van websites en software voor groeiende ondernemers
+- [Diensten](https://jordivdheuvel.me/diensten/): websites vanaf €500 en custom software vanaf €750
+- [Website laten maken](https://jordivdheuvel.me/website-laten-maken/): ontwerp op maat, voor telefoon en desktop, livegang inbegrepen
+- [Custom software](https://jordivdheuvel.me/custom-software/): een programma op maat, vanaf €750; grotere tools worden eerst afgebakend
+- [Prijzen](https://jordivdheuvel.me/prijzen/): wat de vanafprijs dekt en wat eerst wordt afgesproken
+- [Werkwijze](https://jordivdheuvel.me/werkwijze/): van het eerste WhatsApp-bericht tot livegang en latere aanpassingen
+- [Vragen](https://jordivdheuvel.me/vragen/): antwoorden over prijzen, werkwijze, WhatsApp en Noord-Limburg
+
+## Noord-Limburg
+
+- [Noord-Limburg](https://jordivdheuvel.me/noord-limburg/): de acht gemeenten in het werkgebied
+- [Website maken in Venlo](https://jordivdheuvel.me/website-maken-venlo/): Venlo, Blerick, Tegelen en de andere kernen
+- [Website maken in Venray](https://jordivdheuvel.me/website-maken-venray/): Venray, Wanssum en de andere kernen
+- [Website maken in Horst aan de Maas](https://jordivdheuvel.me/website-maken-horst-aan-de-maas/): Horst, Sevenum, Grubbenvorst en de andere kernen
+- [Website maken in Peel en Maas](https://jordivdheuvel.me/website-maken-peel-en-maas/): Panningen, Helden, Maasbree en de andere kernen
+- [Website maken in Beesel](https://jordivdheuvel.me/website-maken-beesel/): Reuver, Offenbeek en Beesel
+- [Website maken in Bergen](https://jordivdheuvel.me/website-maken-bergen/): Bergen, Well, Afferden en de andere kernen
+- [Website maken in Gennep](https://jordivdheuvel.me/website-maken-gennep/): Gennep, Heijen, Milsbeek en de andere kernen
+- [Website maken in Mook en Middelaar](https://jordivdheuvel.me/website-maken-mook-en-middelaar/): Mook, Molenhoek, Middelaar en Plasmolen
+
+## Ontwerpen
+
+- [Werk](https://jordivdheuvel.me/werk/): ontwerpborden van Janssen Voetbalschool en Aetherfield
+- [Janssen Voetbalschool](https://jordivdheuvel.me/werk/janssen-voetbalschool/): ontwerpbord van de website, met link naar de live site
+- [Aetherfield](https://jordivdheuvel.me/werk/aetherfield/): ontwerpbord met stijlgids en pagina’s, met link naar de live site
+
+## Blog
+
+- [Blog](https://jordivdheuvel.me/blog/): artikelen over kosten, keuze tussen website en software, en starten via WhatsApp
+- [Wat kost een website](https://jordivdheuvel.me/blog/wat-kost-een-website/): wat de vanafprijs van €500 dekt en wanneer de prijs verandert
+- [Website of custom software](https://jordivdheuvel.me/blog/website-of-custom-software/): wanneer een website past en wanneer software beter past
+- [Website laten maken via WhatsApp](https://jordivdheuvel.me/blog/website-via-whatsapp/): wat je in het eerste bericht zet
+
+## Contact en over
+
+- [Over Jordi](https://jordivdheuvel.me/over/): wie het werk maakt, vanuit Venlo
+- [Contact](https://jordivdheuvel.me/contact/): WhatsApp 06 12 42 53 90 en wat je in het eerste bericht zet
+- [Privacy](https://jordivdheuvel.me/privacy.html): WhatsApp-berichten, Google Fonts en gegevens op deze site
+- [Sitemap](https://jordivdheuvel.me/sitemap.xml): alle openbare pagina’s
